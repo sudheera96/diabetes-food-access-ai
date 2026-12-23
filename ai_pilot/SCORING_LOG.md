@@ -1,5 +1,4 @@
 # P2 scoring log: research notes by date
-Short summary of the research steps. Shortened on Dec 23, 2026; the earlier full version is in release v1.3 and the commit history.
 
 ## Rules
 - Text scored = answer text only (prompt and model lines excluded). R06b (unscored rerun) excluded.
