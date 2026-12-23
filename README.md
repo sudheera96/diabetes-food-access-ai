@@ -47,7 +47,7 @@ Versions used: Python 3.11.18, pandas 3.1.0, NumPy 2.4.6, SciPy 1.17.1, statsmod
 ## Notes
 - Chatbot answers were collected on October 28 and 30, 2026; chatbot outputs change over time.
 - The food-to-store table is an assumption about what store types usually sell, not a shelf audit.
-- Address check: Census geocoder, web listings, a 5-place hand check, and (for grocery stores) the USDA FNS SNAP Retailer Locator list. All 20 grocery stores named were active SNAP stores at the stated address; all 7 clear errors were food pantries or community programs.
+- Address check: Census geocoder, web listings, and (for grocery stores) the USDA FNS SNAP Retailer Locator list. All 20 grocery stores named were active SNAP stores at the stated address; all 7 clear errors were food pantries or community programs.
 - No human participants or private data were used.
 
 ## Versions
