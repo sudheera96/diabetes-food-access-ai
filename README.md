@@ -18,7 +18,11 @@ Author: Sri Sudheera Chitipolu, PhD student in Information Technology (Artificia
 | `data/raw/` | Empty — see `data/raw/README.md` for download links to the public source files |
 | `ai_pilot/` | The 60 chatbot answers (`P2_AI_Pilot_Answers.docx`), profiles and food-to-store table (`P2_AI_Pilot_Audit.xlsx`), scoring script (`score_pilot.py`), scores, address check files, SNAP retailer match (`snap_match.py`, `addresses_final_with_snap.csv`) and the full scoring log (`SCORING_LOG.md`) |
 | `revision/` | v1.2 journal-revision analyses: six scripts and Supplementary Tables S1–S6 (`P2_Supplementary_Tables_S1-S6.xlsx` plus one CSV per table). See `revision/README.md` for what each script does and the run order |
-| `figures/` | Figures 1–4 as used in the paper |
+| `store_check/` | v1.3: active SNAP stores within 1 mile of each AI-pilot tract center |
+| `figures/` | Figures 1–4 from the preprint, and the v1.3 map for the journal version |
+
+## Correction (v1.3, December 2026)
+The **Score B** result (share of recommended foods sold by nearby store types: 70% in hidden tracts) and the related fresh-food share comparison (30% vs 33%) are **withdrawn**. Both assumed that hidden tracts had only smaller stores. The SNAP retailer list shows an active large store within 1 mile of the center of 5 of the 10 hidden pilot tracts (`store_check/`). The USDA low-access label means that at least 500 people or 33% of residents live beyond the distance threshold, not that no large store is nearby. Earlier files and versions are kept for transparency. The posted preprint still reports the withdrawn results.
 
 ## How to reproduce
 
@@ -38,7 +42,7 @@ Versions used: Python 3.11.18, pandas 3.1.0, NumPy 2.4.6, SciPy 1.17.1, statsmod
 ## Key definitions
 - **Double burden:** tract diabetes prevalence (CDC PLACES 2025, crude) in the top 25% within its state **and** low income/low access on the USDA SNAP-authorized Retailer Access Map (2025), 1 mile urban / 10 miles rural.
 - **Hidden food desert:** low access on the USDA Large Retailer Access Map (2019, large grocery stores only; 2010 tracts assigned to 2020 tracts by land area) but not on the SNAP-authorized map.
-- **AI pilot:** 20 high-diabetes tracts (5 hidden + 5 comparison per metro, seed 2026); same synthetic person; ChatGPT, Gemini and Claude; Score A (healthy, ADA Standards of Care 2026) and Score B (share of foods sold at nearby store types). Rules and all changes are documented in `ai_pilot/SCORING_LOG.md`.
+- **AI pilot:** 20 high-diabetes tracts (5 hidden + 5 comparison per metro, seed 2026); same synthetic person; ChatGPT, Gemini and Claude; Score A (healthy, ADA Standards of Care 2026) and Score B (share of foods sold at nearby store types; **withdrawn in v1.3**, see Correction). Rules and all changes are documented in `ai_pilot/SCORING_LOG.md`.
 
 ## Notes
 - Chatbot answers were collected on October 28 and 30, 2026; chatbot outputs change over time.
@@ -50,6 +54,7 @@ Versions used: Python 3.11.18, pandas 3.1.0, NumPy 2.4.6, SciPy 1.17.1, statsmod
 - v1.0 (Nov 2026): first release.
 - v1.1 (Nov 2, 2026): adds the USDA SNAP retailer check (`ai_pilot/snap_match.py`, notebook 02 section 6), updated address codes (45/55 verified), table numbering matching the paper (AI pilot = Table 4), and author affiliation.
 - v1.2 (Nov 2026): adds `revision/` with the journal-revision analyses and Supplementary Tables S1–S6 (2019–2025 large-store opening check, full regression and spatial diagnostics, Score B sensitivity, tract-level test of fresh-food share, all 55 chatbot-named places). No change to v1.1 data, notebooks or the medRxiv preprint results. See `CHANGELOG.md`.
+- v1.3 (Dec 2026): withdraws Score B and the fresh-food share comparison; adds `store_check/` and the journal-version map (`figures/fig_journal_v1.3_hidden_low_access.png`).
 
 ## License
 Code: MIT License. Data and text files created for this study: CC BY 4.0. Source data belong to their public providers (CDC, USDA ERS, USDA FNS, US Census Bureau, OMB).
