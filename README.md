@@ -54,7 +54,7 @@ Versions used: Python 3.11.18, pandas 3.1.0, NumPy 2.4.6, SciPy 1.17.1, statsmod
 - v1.0 (Nov 2026): first release.
 - v1.1 (Nov 2, 2026): adds the USDA SNAP retailer check (`ai_pilot/snap_match.py`, notebook 02 section 6), updated address codes (45/55 verified), table numbering matching the paper (AI pilot = Table 4), and author affiliation.
 - v1.2 (Nov 2026): adds `revision/` with the journal-revision analyses and Supplementary Tables S1–S6 (2019–2025 large-store opening check, full regression and spatial diagnostics, Score B sensitivity, tract-level test of fresh-food share, all 55 chatbot-named places). No change to v1.1 data, notebooks or the medRxiv preprint results. See `CHANGELOG.md`.
-- v1.3 (Dec 2026): withdraws Score B and the fresh-food share comparison; adds `store_check/` and the journal-version map (`figures/fig_journal_v1.3_hidden_low_access.png`).
+- v1.3 (Dec 2026): withdraws Score B and the fresh-food share comparison; adds `store_check/`, notebook `notebooks/03_store_check.ipynb` and the journal-version map (`figures/fig_journal_v1.3_hidden_low_access.png`).
 
 ## License
 Code: MIT License. Data and text files created for this study: CC BY 4.0. Source data belong to their public providers (CDC, USDA ERS, USDA FNS, US Census Bureau, OMB).

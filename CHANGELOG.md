@@ -1,7 +1,7 @@
 ## v1.3 (December 2026)
 - Withdrawn: Score B (supplementary table S3) and the fresh-food share comparison (S4). Both assumed hidden tracts had only smaller stores.
 - Added store_check/: active SNAP stores within 1 mile of each pilot tract center (large store near 5 of 10 hidden tracts).
-- Added the journal-version map in figures/.
+- Added notebooks/03_store_check.ipynb (store check and map, with outputs) and the journal-version map in figures/.
 - Data files, earlier scripts and earlier results are unchanged and kept for transparency.
 
 ## v1.2 (November 2026)
