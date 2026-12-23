@@ -1,5 +1,7 @@
 # revision/ — journal-revision analyses (v1.2, November 2026)
 
+**v1.3 note:** S3 (Score B sensitivity) and S4 (fresh-food share test) are withdrawn; see the Correction in the main README.
+
 These scripts and tables support the journal version of:
 Chitipolu SS. Before AI tells patients what to eat, it needs to know where they live (medRxiv preprint
 doi:10.64898/2026.11.03.26367208). The posted preprint is unchanged; these files add the checks made for journal review.
